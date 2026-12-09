@@ -19,19 +19,46 @@ namespace StudentsRegistractionForm
 
         private void btnFillDetails_Click(object sender, EventArgs e)
         {
-            txtFName2.Text = txtFName1.Text;
-            txtLName2.Text = txtLName1.Text;
+            // txtFName2.Text = txtFName1.Text;
+            string fname = txtFName1.Text;
+            txtFName2.Text = fname;
 
-            dtDOB2.Value = dtDOB1.Value;
+            //txtLName2.Text = txtLName1.Text;
+            string lname = txtLName1.Text;
+            txtLName2.Text = lname;
 
-            txtAdd2.Text = txtAdd1.Text;
-            txtTele2.Text = txtTele1.Text;
+            //dtDOB2.Value = dtDOB1.Value;
+            DateTime dob = dtDOB1.Value;
+            dtDOB2.Value = dob;
 
-            rdMale2.Checked = rdMale1.Checked;
-            rdFemale2.Checked = rdFemale1.Checked;
-           
+            // txtAdd2.Text = txtAdd1.Text;
+            String address=txtAdd1.Text;
+            txtAdd2.Text = address;
 
-            txtNIC2.Text = txtNIC1.Text;
+            
+            //txtTele2.Text = txtTele1.Text;
+            string telenumber=txtTele1.Text;
+            txtTele2.Text = telenumber;
+
+            //rdMale2.Checked = rdMale1.Checked;
+            //rdFemale2.Checked = rdFemale1.Checked;
+
+            //if (rdMale1.Checked)
+           // {
+             //   rdMale2.Checked = true;
+           // }
+            //else 
+            //{
+            //    rdFemale2.Checked = true;
+            //}
+
+            rdMale2.Checked = rdMale1.Checked ? true : false;
+            rdFemale2.Checked = rdMale1.Checked ? false : true;
+
+
+            // txtNIC2.Text = txtNIC1.Text;
+            string nic = txtNIC1.Text;
+            txtNIC2.Text = nic;
 
 
         }

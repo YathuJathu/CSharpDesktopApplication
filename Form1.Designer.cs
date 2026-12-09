@@ -63,9 +63,10 @@
             // 
             this.label1.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.label1.Dock = System.Windows.Forms.DockStyle.Top;
+            this.label1.Font = new System.Drawing.Font("Microsoft YaHei Light", 16.2F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(0, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(800, 23);
+            this.label1.Size = new System.Drawing.Size(800, 36);
             this.label1.TabIndex = 0;
             this.label1.Text = "Students Regidtraction Form";
             this.label1.TextAlign = System.Drawing.ContentAlignment.TopCenter;
@@ -73,7 +74,7 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(19, 96);
+            this.label2.Location = new System.Drawing.Point(36, 77);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(72, 16);
             this.label2.TabIndex = 1;
@@ -82,7 +83,7 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(19, 131);
+            this.label3.Location = new System.Drawing.Point(36, 112);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(72, 16);
             this.label3.TabIndex = 2;
@@ -91,7 +92,7 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(19, 177);
+            this.label4.Location = new System.Drawing.Point(36, 158);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(36, 16);
             this.label4.TabIndex = 3;
@@ -100,7 +101,7 @@
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(19, 222);
+            this.label5.Location = new System.Drawing.Point(36, 203);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(58, 16);
             this.label5.TabIndex = 4;
@@ -109,7 +110,7 @@
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(19, 268);
+            this.label6.Location = new System.Drawing.Point(36, 249);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(124, 16);
             this.label6.TabIndex = 5;
@@ -118,7 +119,7 @@
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(19, 321);
+            this.label7.Location = new System.Drawing.Point(36, 302);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(52, 16);
             this.label7.TabIndex = 6;
@@ -127,7 +128,7 @@
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Location = new System.Drawing.Point(19, 369);
+            this.label8.Location = new System.Drawing.Point(36, 350);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(29, 16);
             this.label8.TabIndex = 7;
@@ -135,70 +136,70 @@
             // 
             // txtFName1
             // 
-            this.txtFName1.Location = new System.Drawing.Point(218, 89);
+            this.txtFName1.Location = new System.Drawing.Point(235, 70);
             this.txtFName1.Name = "txtFName1";
             this.txtFName1.Size = new System.Drawing.Size(165, 22);
             this.txtFName1.TabIndex = 0;
             // 
             // txtFName2
             // 
-            this.txtFName2.Location = new System.Drawing.Point(474, 89);
+            this.txtFName2.Location = new System.Drawing.Point(491, 70);
             this.txtFName2.Name = "txtFName2";
             this.txtFName2.Size = new System.Drawing.Size(165, 22);
             this.txtFName2.TabIndex = 9;
             // 
             // txtLName1
             // 
-            this.txtLName1.Location = new System.Drawing.Point(218, 131);
+            this.txtLName1.Location = new System.Drawing.Point(235, 112);
             this.txtLName1.Name = "txtLName1";
             this.txtLName1.Size = new System.Drawing.Size(165, 22);
             this.txtLName1.TabIndex = 2;
             // 
             // txtLName2
             // 
-            this.txtLName2.Location = new System.Drawing.Point(474, 131);
+            this.txtLName2.Location = new System.Drawing.Point(491, 112);
             this.txtLName2.Name = "txtLName2";
             this.txtLName2.Size = new System.Drawing.Size(165, 22);
             this.txtLName2.TabIndex = 11;
             // 
             // txtAdd1
             // 
-            this.txtAdd1.Location = new System.Drawing.Point(218, 216);
+            this.txtAdd1.Location = new System.Drawing.Point(235, 197);
             this.txtAdd1.Name = "txtAdd1";
             this.txtAdd1.Size = new System.Drawing.Size(165, 22);
             this.txtAdd1.TabIndex = 4;
             // 
             // txtAdd2
             // 
-            this.txtAdd2.Location = new System.Drawing.Point(474, 222);
+            this.txtAdd2.Location = new System.Drawing.Point(491, 203);
             this.txtAdd2.Name = "txtAdd2";
             this.txtAdd2.Size = new System.Drawing.Size(165, 22);
             this.txtAdd2.TabIndex = 13;
             // 
             // txtTele1
             // 
-            this.txtTele1.Location = new System.Drawing.Point(218, 268);
+            this.txtTele1.Location = new System.Drawing.Point(235, 249);
             this.txtTele1.Name = "txtTele1";
             this.txtTele1.Size = new System.Drawing.Size(165, 22);
             this.txtTele1.TabIndex = 5;
             // 
             // txtTele2
             // 
-            this.txtTele2.Location = new System.Drawing.Point(474, 267);
+            this.txtTele2.Location = new System.Drawing.Point(491, 248);
             this.txtTele2.Name = "txtTele2";
             this.txtTele2.Size = new System.Drawing.Size(165, 22);
             this.txtTele2.TabIndex = 15;
             // 
             // txtNIC1
             // 
-            this.txtNIC1.Location = new System.Drawing.Point(218, 363);
+            this.txtNIC1.Location = new System.Drawing.Point(235, 344);
             this.txtNIC1.Name = "txtNIC1";
             this.txtNIC1.Size = new System.Drawing.Size(165, 22);
             this.txtNIC1.TabIndex = 8;
             // 
             // txtNIC2
             // 
-            this.txtNIC2.Location = new System.Drawing.Point(474, 363);
+            this.txtNIC2.Location = new System.Drawing.Point(491, 344);
             this.txtNIC2.Name = "txtNIC2";
             this.txtNIC2.Size = new System.Drawing.Size(165, 22);
             this.txtNIC2.TabIndex = 18;
@@ -241,16 +242,16 @@
             this.rdFemale2.AutoSize = true;
             this.rdFemale2.Location = new System.Drawing.Point(83, 22);
             this.rdFemale2.Name = "rdFemale2";
-            this.rdFemale2.Size = new System.Drawing.Size(82, 20);
+            this.rdFemale2.Size = new System.Drawing.Size(74, 20);
             this.rdFemale2.TabIndex = 22;
             this.rdFemale2.TabStop = true;
-            this.rdFemale2.Text = "Femaale";
+            this.rdFemale2.Text = "Female";
             this.rdFemale2.UseVisualStyleBackColor = true;
             // 
             // dtDOB1
             // 
             this.dtDOB1.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtDOB1.Location = new System.Drawing.Point(218, 177);
+            this.dtDOB1.Location = new System.Drawing.Point(235, 158);
             this.dtDOB1.Name = "dtDOB1";
             this.dtDOB1.Size = new System.Drawing.Size(165, 22);
             this.dtDOB1.TabIndex = 3;
@@ -258,17 +259,17 @@
             // dtDOB2
             // 
             this.dtDOB2.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtDOB2.Location = new System.Drawing.Point(474, 177);
+            this.dtDOB2.Location = new System.Drawing.Point(491, 158);
             this.dtDOB2.Name = "dtDOB2";
             this.dtDOB2.Size = new System.Drawing.Size(165, 22);
             this.dtDOB2.TabIndex = 25;
             // 
             // btnFillDetails
             // 
-            this.btnFillDetails.Location = new System.Drawing.Point(369, 405);
+            this.btnFillDetails.Location = new System.Drawing.Point(278, 396);
             this.btnFillDetails.Name = "btnFillDetails";
             this.btnFillDetails.Size = new System.Drawing.Size(122, 23);
-            this.btnFillDetails.TabIndex = 26;
+            this.btnFillDetails.TabIndex = 9;
             this.btnFillDetails.Text = "Fill Details";
             this.btnFillDetails.UseVisualStyleBackColor = true;
             this.btnFillDetails.Click += new System.EventHandler(this.btnFillDetails_Click);
@@ -277,7 +278,7 @@
             // 
             this.groupBox1.Controls.Add(this.rdMale1);
             this.groupBox1.Controls.Add(this.rdFemale1);
-            this.groupBox1.Location = new System.Drawing.Point(218, 297);
+            this.groupBox1.Location = new System.Drawing.Point(235, 278);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Size = new System.Drawing.Size(165, 62);
             this.groupBox1.TabIndex = 27;
@@ -287,7 +288,7 @@
             // 
             this.groupBox2.Controls.Add(this.rdMale2);
             this.groupBox2.Controls.Add(this.rdFemale2);
-            this.groupBox2.Location = new System.Drawing.Point(474, 297);
+            this.groupBox2.Location = new System.Drawing.Point(491, 278);
             this.groupBox2.Name = "groupBox2";
             this.groupBox2.Size = new System.Drawing.Size(200, 60);
             this.groupBox2.TabIndex = 28;
